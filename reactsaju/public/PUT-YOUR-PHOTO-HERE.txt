@@ -1,0 +1,13 @@
+HOW TO ADD YOUR PROFILE PHOTO
+==============================
+
+1. Copy your photo into this folder (public/)
+
+2. Rename it to exactly:  profile.jpg
+
+   (Or use profile.png and change App.js line:
+    src={`${process.env.PUBLIC_URL}/profile.png`})
+
+3. Save the file, then refresh the browser (Ctrl + F5)
+
+Recommended: square photo, at least 300x300 pixels.
